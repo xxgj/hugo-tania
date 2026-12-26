@@ -1,0 +1,49 @@
+/* Projects */
+.projects .project:last-of-type {
+  border-bottom-width: 0;
+}
+
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 2px solid var(--light-background);
+}
+.project .icon {
+  font-size: 1.5rem;
+  width: 40px;
+}
+.project a {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.25rem;
+  border-width: 0;
+}
+.project a:hover h3 {
+  text-decoration: underline;
+}
+.project a.button {
+  margin-left: 1.5rem;
+  border-width: 2px;
+}
+.project h3 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+.project .description {
+  font-size: 1.1rem;
+  color: var(--light-font-color);
+}
+
+@media screen and (min-width: 800px) {
+  .project {
+    border-bottom-width: 0;
+  }
+  .project h3 {
+    font-size: 1.3rem;
+  }
+  .project .description {
+    font-size: 1rem;
+  }
+}

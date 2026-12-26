@@ -35,7 +35,7 @@
 </section>
 
 {{- $scope := .Site }}
-{{- $paginator := .Paginate (where $scope.RegularPages ".Params.type" "!=" "page") }}
+{{- $paginator := .Paginate (where $scope.RegularPages "Type" "!=" "page") }}
 
 {{- if gt $paginator.TotalPages 1}}
 <section>

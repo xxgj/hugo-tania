@@ -1,0 +1,10 @@
+.my {
+  padding-top: 2rem;
+}
+.my a {
+  border: none;
+  margin-right: 1rem;
+}
+.my a:hover {
+  border: none;
+}

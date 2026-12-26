@@ -1,0 +1,355 @@
+code, pre {
+  font-size: 0.9rem;
+  font-family: var(--code-font-family);
+  background: #373b41;
+}
+
+:not(pre) > code {
+  color: var(--dark-font-color);
+  background: var(--light-background);
+}
+
+code {
+  padding: 3px 5px;
+  border-radius: 4px;
+  color: #f8f8f2;
+}
+
+pre > code {
+  display: block;
+}
+
+.highlight > .chroma {
+  margin: 0 0 2rem;
+  border-radius: 5px;
+  overflow-x: auto;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.125);
+  position: relative;
+  background: #373b41;
+}
+.highlight > .chroma code {
+  padding: 40px 10px 10px;
+}
+.highlight > .chroma code[data-lang]::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 2px 10px;
+  width: 100%;
+  height: 30px;
+  font-size: 0.9rem;
+  line-height: 1.9;
+  font-weight: bold;
+  color: #b1b1b1;
+  background: darken(#373b41, 3%);
+  content: attr(data-lang);
+}
+.highlight > .chroma table {
+  position: relative;
+  border: none;
+}
+.highlight > .chroma table code {
+  padding: 0;
+}
+.highlight > .chroma .lntd:first-child {
+  width: 10px;
+}
+.highlight > .chroma .lntd:first-child pre {
+  margin: 0;
+  padding: 40px 7px 10px;
+}
+.highlight > .chroma .lntd:last-child {
+  vertical-align: top;
+}
+.highlight > .chroma .lntd:last-child pre {
+  margin: 0;
+  padding: 40px 10px 10px;
+}
+.highlight > .chroma table, .highlight > .chroma tr, .highlight > .chroma td {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  border-collapse: collapse;
+  border: none;
+}
+.highlight > .chroma {
+  /* LineHighlight */
+}
+.highlight > .chroma .hl {
+  display: block;
+  width: 100%;
+  background-color: black;
+}
+.highlight > .chroma {
+  /* LineNumbersTable */
+}
+.highlight > .chroma .lnt {
+  color: #7f7f7f;
+}
+.highlight > .chroma {
+  /* LineNumbers */
+}
+.highlight > .chroma .ln {
+  padding: 0 0.4em 0 0.4em;
+  color: #7f7f7f;
+}
+.highlight > .chroma .err {
+  color: #960050;
+}
+.highlight > .chroma { /* Error */ }
+.highlight > .chroma .c {
+  color: #999999;
+}
+.highlight > .chroma { /* Comment */ }
+.highlight > .chroma .err {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Error */ }
+.highlight > .chroma .k {
+  color: #cc99cc;
+}
+.highlight > .chroma { /* Keyword */ }
+.highlight > .chroma .l {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal */ }
+.highlight > .chroma .n {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Name */ }
+.highlight > .chroma .o {
+  color: #66cccc;
+}
+.highlight > .chroma { /* Operator */ }
+.highlight > .chroma .p {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Punctuation */ }
+.highlight > .chroma .cm {
+  color: #999999;
+}
+.highlight > .chroma { /* Comment.Multiline */ }
+.highlight > .chroma .cp {
+  color: #999999;
+}
+.highlight > .chroma { /* Comment.Preproc */ }
+.highlight > .chroma .c1 {
+  color: #999999;
+}
+.highlight > .chroma { /* Comment.Single */ }
+.highlight > .chroma .cs {
+  color: #999999;
+}
+.highlight > .chroma { /* Comment.Special */ }
+.highlight > .chroma .gd {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Generic.Deleted */ }
+.highlight > .chroma .ge {
+  font-style: italic;
+}
+.highlight > .chroma { /* Generic.Emph */ }
+.highlight > .chroma .gh {
+  color: #cccccc;
+  font-weight: bold;
+}
+.highlight > .chroma { /* Generic.Heading */ }
+.highlight > .chroma .gi {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Generic.Inserted */ }
+.highlight > .chroma .gp {
+  color: #999999;
+  font-weight: bold;
+}
+.highlight > .chroma { /* Generic.Prompt */ }
+.highlight > .chroma .gs {
+  font-weight: bold;
+}
+.highlight > .chroma { /* Generic.Strong */ }
+.highlight > .chroma .gu {
+  color: #66cccc;
+  font-weight: bold;
+}
+.highlight > .chroma { /* Generic.Subheading */ }
+.highlight > .chroma .kc {
+  color: #cc99cc;
+}
+.highlight > .chroma { /* Keyword.Constant */ }
+.highlight > .chroma .kd {
+  color: #cc99cc;
+}
+.highlight > .chroma { /* Keyword.Declaration */ }
+.highlight > .chroma .kn {
+  color: #66cccc;
+}
+.highlight > .chroma { /* Keyword.Namespace */ }
+.highlight > .chroma .kp {
+  color: #cc99cc;
+}
+.highlight > .chroma { /* Keyword.Pseudo */ }
+.highlight > .chroma .kr {
+  color: #cc99cc;
+}
+.highlight > .chroma { /* Keyword.Reserved */ }
+.highlight > .chroma .kt {
+  color: #ffcc66;
+}
+.highlight > .chroma { /* Keyword.Type */ }
+.highlight > .chroma .ld {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.Date */ }
+.highlight > .chroma .m {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.Number */ }
+.highlight > .chroma .s {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String */ }
+.highlight > .chroma .na {
+  color: #6699cc;
+}
+.highlight > .chroma { /* Name.Attribute */ }
+.highlight > .chroma .nb {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Name.Builtin */ }
+.highlight > .chroma .nc {
+  color: #ffcc66;
+}
+.highlight > .chroma { /* Name.Class */ }
+.highlight > .chroma .no {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Name.Constant */ }
+.highlight > .chroma .nd {
+  color: #66cccc;
+}
+.highlight > .chroma { /* Name.Decorator */ }
+.highlight > .chroma .ni {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Name.Entity */ }
+.highlight > .chroma .ne {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Name.Exception */ }
+.highlight > .chroma .nf {
+  color: #6699cc;
+}
+.highlight > .chroma { /* Name.Function */ }
+.highlight > .chroma .nl {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Name.Label */ }
+.highlight > .chroma .nn {
+  color: #ffcc66;
+}
+.highlight > .chroma { /* Name.Namespace */ }
+.highlight > .chroma .nx {
+  color: #6699cc;
+}
+.highlight > .chroma { /* Name.Other */ }
+.highlight > .chroma .py {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Name.Property */ }
+.highlight > .chroma .nt {
+  color: #66cccc;
+}
+.highlight > .chroma { /* Name.Tag */ }
+.highlight > .chroma .nv {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Name.Variable */ }
+.highlight > .chroma .ow {
+  color: #66cccc;
+}
+.highlight > .chroma { /* Operator.Word */ }
+.highlight > .chroma .w {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Text.Whitespace */ }
+.highlight > .chroma .mf {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.Number.Float */ }
+.highlight > .chroma .mh {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.Number.Hex */ }
+.highlight > .chroma .mi {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.Number.Integer */ }
+.highlight > .chroma .mo {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.Number.Oct */ }
+.highlight > .chroma .sb {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Backtick */ }
+.highlight > .chroma .sc {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Literal.String.Char */ }
+.highlight > .chroma .sd {
+  color: #999999;
+}
+.highlight > .chroma { /* Literal.String.Doc */ }
+.highlight > .chroma .s2 {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Double */ }
+.highlight > .chroma .se {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.String.Escape */ }
+.highlight > .chroma .sh {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Heredoc */ }
+.highlight > .chroma .si {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.String.Interpol */ }
+.highlight > .chroma .sx {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Other */ }
+.highlight > .chroma .sr {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Regex */ }
+.highlight > .chroma .s1 {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Single */ }
+.highlight > .chroma .ss {
+  color: #99cc99;
+}
+.highlight > .chroma { /* Literal.String.Symbol */ }
+.highlight > .chroma .bp {
+  color: #cccccc;
+}
+.highlight > .chroma { /* Name.Builtin.Pseudo */ }
+.highlight > .chroma .vc {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Name.Variable.Class */ }
+.highlight > .chroma .vg {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Name.Variable.Global */ }
+.highlight > .chroma .vi {
+  color: #f2777a;
+}
+.highlight > .chroma { /* Name.Variable.Instance */ }
+.highlight > .chroma .il {
+  color: #f99157;
+}
+.highlight > .chroma { /* Literal.Number.Integer.Long */ }

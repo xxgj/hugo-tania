@@ -42,7 +42,38 @@
     {{ partial "post-meta.html" . }}
 
     <link rel="shortcut icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}" />
-    {{ $style := resources.Get "sass/main.scss" | toCSS | minify | fingerprint }}
+    {{ $styles := slice
+        "css/base/normalize.css"
+        "css/base/reset.css"
+        "css/base/variables.css"
+        "css/base/grid.css"
+        "css/base/scaffolding.css"
+        "css/base/headings.css"
+        "css/base/links.css"
+        "css/components/navbar.css"
+        "css/components/bio.css"
+        "css/components/posts.css"
+        "css/components/post_tag.css"
+        "css/components/footer.css"
+        "css/components/helpers.css"
+        "css/components/table.css"
+        "css/components/tags.css"
+        "css/components/search.css"
+        "css/components/post.css"
+        "css/components/comments.css"
+        "css/components/highlight.css"
+        "css/components/footnotes.css"
+        "css/components/suggested.css"
+        "css/components/projects.css"
+        "css/components/terms.css"
+        "css/components/pagination.css"
+        "css/base/dark.css"
+    }}
+    {{ $cssResources := slice }}
+    {{ range $styles }}
+        {{ $cssResources = $cssResources | append (resources.Get .) }}
+    {{ end }}
+    {{ $style := $cssResources | resources.Concat "css/main.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ $style.RelPermalink }}">
     {{ partial "head/custom.html" . }}
 </head>

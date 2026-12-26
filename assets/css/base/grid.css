@@ -1,5 +1,4 @@
 /* Grid and flex */
-
 .flex {
   display: flex;
   align-items: center;
@@ -15,7 +14,6 @@
     flex-direction: row;
   }
 }
-
 .flex-col {
   flex: 1;
 }

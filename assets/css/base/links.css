@@ -1,0 +1,15 @@
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a.image-link {
+  border-width: 0;
+}
+a code[class*=language-] {
+  color: var(--link-color) !important;
+}
+a code[class*=language-]:hover {
+  background: var(--link-color) !important;
+  color: white !important;
+}
